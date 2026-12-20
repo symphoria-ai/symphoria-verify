@@ -11,7 +11,7 @@ They need two libraries, pinned in `requirements.txt`: PyNaCl (Ed25519) and open
 OpenTimestamps reference code).
 
 ```sh
-git clone https://github.com/asultans/symphoria-verify && cd symphoria-verify
+git clone https://github.com/symphoria-ai/symphoria-verify && cd symphoria-verify
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 .venv/bin/python verify_case.py fetch hCaKbTi9psicsmdqgODx cases/destinus   # the one step that uses the network
